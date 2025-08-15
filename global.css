@@ -1,4 +1,12 @@
-@import "nativewind/theme.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    font-family: "Geologica", sans-serif;
+  }
+}
 
 :root {
   /* Educational platform color tokens */
